@@ -10,6 +10,8 @@ name: Weekly browser leak and error scan
 # api/tests/scan/allowlist.json. The run's summary lists the failures with their numbers.
 
 on:
+  # TEMPORARY, remove before merge: a workflow that is not on master yet can only run from its pull request
+  pull_request:
   schedule:
     # Sunday night: nothing else runs, and a week of commits is in
     - cron: '23 1 * * 0'
